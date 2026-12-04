@@ -24,7 +24,7 @@
 <!-- cards:stats:start -->
 <div align="center">
 
-| 📦 **61** | ⭐ **111** | 🔥 **9k** | 🗓️ **15** |
+| 📦 **61** | ⭐ **112** | 🔥 **9k** | 🗓️ **15** |
 |:-:|:-:|:-:|:-:|
 | Repositories | Stars | Contributions (last year) | Years on GitHub |
 
@@ -58,7 +58,7 @@ JavaScript   🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   3 %
 
 <!-- cards:projects:start -->
 <table>
-<tr><td width="50%" valign="top"><a href="https://github.com/SckyzO/slurm_exporter"><b>slurm_exporter</b></a> · 🟩 Go<br>Slurm Exporter is a Prometheus exporter designed to scrape and expose a comprehensive range of performance and…<br><sub>⭐ 59 · 🍴 20</sub></td><td width="50%" valign="top"><a href="https://github.com/SckyzO/rackscope"><b>rackscope</b></a> · 🟦 TypeScript<br>Physical infrastructure visibility for data centers and HPC clusters<br><sub>⭐ 10</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/SckyzO/slurm_exporter"><b>slurm_exporter</b></a> · 🟩 Go<br>Slurm Exporter is a Prometheus exporter designed to scrape and expose a comprehensive range of performance and…<br><sub>⭐ 59 · 🍴 20</sub></td><td width="50%" valign="top"><a href="https://github.com/SckyzO/rackscope"><b>rackscope</b></a> · 🟦 TypeScript<br>Physical infrastructure visibility for data centers and HPC clusters<br><sub>⭐ 11</sub></td></tr>
 <tr><td width="50%" valign="top"><a href="https://github.com/SckyzO/cosmos"><b>cosmos</b></a> · 🟦 TypeScript<br>React design system for admin panels, dashboards and monitoring tools: Tailwind 4 theme (4 themes, 12 accents), 174…<br><sub>⭐ 4</sub></td><td width="50%" valign="top"><a href="https://github.com/SckyzO/monitoring-hub"><b>monitoring-hub</b></a> · 🟨 Python<br>🏭 Automated Software Factory for Prometheus Exporters. Multi-arch RPM/DEB packages + OCI images. GPG-signed…<br><sub>⭐ 2</sub></td></tr>
 </table>
 <!-- cards:projects:end -->
@@ -82,9 +82,9 @@ Pull requests I opened on projects I don't own.
 <!-- cards:contributions:start -->
 | Repository | Pull requests | ⭐ |
 |---|:-:|:-:|
-| [fairecasoimeme/Zlinky_TIC](https://github.com/fairecasoimeme/Zlinky_TIC) | 7 | 464 |
+| [fairecasoimeme/Zlinky_TIC](https://github.com/fairecasoimeme/Zlinky_TIC) | 7 | 465 |
 | [Dtcreation/Firmware-Molise-Artillery](https://github.com/Dtcreation/Firmware-Molise-Artillery) | 7 | 67 |
-| [ClusterLabs/ha_cluster_exporter](https://github.com/ClusterLabs/ha_cluster_exporter) | 2 | 85 |
+| [ClusterLabs/ha_cluster_exporter](https://github.com/ClusterLabs/ha_cluster_exporter) | 2 | 84 |
 | [treydock/eseries_exporter](https://github.com/treydock/eseries_exporter) | 2 | 6 |
 | [prometheus/docs](https://github.com/prometheus/docs) | 1 | 727 |
 <!-- cards:contributions:end -->
