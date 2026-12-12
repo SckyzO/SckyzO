@@ -24,7 +24,7 @@
 <!-- cards:stats:start -->
 <div align="center">
 
-| 📦 **61** | ⭐ **112** | 🔥 **9.4k** | 🗓️ **15** |
+| 📦 **61** | ⭐ **112** | 🔥 **9.5k** | 🗓️ **15** |
 |:-:|:-:|:-:|:-:|
 | Repositories | Stars | Contributions (last year) | Years on GitHub |
 
@@ -67,11 +67,11 @@ JavaScript   🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   3 %
 
 <!-- cards:releases:start -->
 ```diff
-+ grafana-plugin-slurm-panel  v0.1.2                       2026-11-27
-+ cosmos                      @sckyzo/cosmos-charts@0.9.0  2026-11-06
-+ suivi-loyers                v1.3.1                       2026-10-30
-+ slurm_exporter              v1.8.6                       2026-10-27
-+ cosmos-docusaurus-theme     v2.2.7                       2026-10-25
++ cosmos                      @sckyzo/cosmos-charts@0.10.1  2026-12-12
++ grafana-plugin-slurm-panel  v0.1.2                        2026-11-27
++ suivi-loyers                v1.3.1                        2026-10-30
++ slurm_exporter              v1.8.6                        2026-10-27
++ cosmos-docusaurus-theme     v2.2.7                        2026-10-25
 ```
 <!-- cards:releases:end -->
 
