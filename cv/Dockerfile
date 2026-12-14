@@ -1,5 +1,5 @@
 # Stage 1: Build
-FROM mcr.microsoft.com/playwright:v1.65.2-jammy AS builder
+FROM mcr.microsoft.com/playwright:v1.66.0-jammy AS builder
 
 WORKDIR /app
 
