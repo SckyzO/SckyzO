@@ -24,7 +24,7 @@
 <!-- cards:stats:start -->
 <div align="center">
 
-| 📦 **61** | ⭐ **114** | 🔥 **9.6k** | 🗓️ **15** |
+| 📦 **61** | ⭐ **114** | 🔥 **9.9k** | 🗓️ **15** |
 |:-:|:-:|:-:|:-:|
 | Repositories | Stars | Contributions (last year) | Years on GitHub |
 
@@ -46,7 +46,7 @@
 ```text
 TypeScript   🟦🟦🟦🟦🟦🟦🟦⬜⬜⬜  68 %
 Go           🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜  13 %
-Python       🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜  13 %
+Python       🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜  12 %
 Go Template  ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜   4 %
 JavaScript   🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   3 %
 ```
@@ -59,7 +59,7 @@ JavaScript   🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   3 %
 <!-- cards:projects:start -->
 <table>
 <tr><td width="50%" valign="top"><a href="https://github.com/SckyzO/slurm_exporter"><b>slurm_exporter</b></a> · 🟩 Go<br>Slurm Exporter is a Prometheus exporter designed to scrape and expose a comprehensive range of performance and…<br><sub>⭐ 60 · 🍴 20</sub></td><td width="50%" valign="top"><a href="https://github.com/SckyzO/rackscope"><b>rackscope</b></a> · 🟦 TypeScript<br>Physical infrastructure visibility for data centers and HPC clusters<br><sub>⭐ 11</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/SckyzO/cosmos"><b>cosmos</b></a> · 🟦 TypeScript<br>React design system for admin panels, dashboards and monitoring tools: Tailwind 4 theme (4 themes, 12 accents), 175…<br><sub>⭐ 5</sub></td><td width="50%" valign="top"><a href="https://github.com/SckyzO/monitoring-hub"><b>monitoring-hub</b></a> · 🟨 Python<br>🏭 Automated Software Factory for Prometheus Exporters. Multi-arch RPM/DEB packages + OCI images. GPG-signed…<br><sub>⭐ 2</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/SckyzO/cosmos"><b>cosmos</b></a> · 🟦 TypeScript<br>React design system for admin panels, dashboards and monitoring tools: Tailwind 4 theme (4 themes, 12 accents), 179…<br><sub>⭐ 5</sub></td><td width="50%" valign="top"><a href="https://github.com/SckyzO/monitoring-hub"><b>monitoring-hub</b></a> · 🟨 Python<br>🏭 Automated Software Factory for Prometheus Exporters. Multi-arch RPM/DEB packages + OCI images. GPG-signed…<br><sub>⭐ 2</sub></td></tr>
 </table>
 <!-- cards:projects:end -->
 
@@ -67,7 +67,7 @@ JavaScript   🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   3 %
 
 <!-- cards:releases:start -->
 ```diff
-+ cosmos                      @sckyzo/cosmos-charts@0.12.0  2026-12-13
++ cosmos                      @sckyzo/cosmos-charts@0.14.0  2026-12-15
 + grafana-plugin-slurm-panel  v0.1.2                        2026-11-27
 + suivi-loyers                v1.3.1                        2026-10-30
 + slurm_exporter              v1.8.6                        2026-10-27
