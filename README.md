@@ -24,7 +24,7 @@
 <!-- cards:stats:start -->
 <div align="center">
 
-| 📦 **62** | ⭐ **114** | 🔥 **10.2k** | 🗓️ **15** |
+| 📦 **62** | ⭐ **114** | 🔥 **10.5k** | 🗓️ **15** |
 |:-:|:-:|:-:|:-:|
 | Repositories | Stars | Contributions (last year) | Years on GitHub |
 
@@ -44,11 +44,11 @@
 
 <!-- cards:languages:start -->
 ```text
-TypeScript   🟦🟦🟦🟦🟦🟦🟦⬜⬜⬜  74 %
-Go           🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜  10 %
-Python       🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜  10 %
-JavaScript   🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   3 %
-Go Template  ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜   3 %
+TypeScript  🟦🟦🟦🟦🟦🟦🟦⬜⬜⬜  66 %
+HTML        ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜  14 %
+Go          🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜   9 %
+Python      🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜   8 %
+JavaScript  🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   3 %
 ```
 <!-- cards:languages:end -->
 
@@ -59,7 +59,7 @@ Go Template  ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜   3 %
 <!-- cards:projects:start -->
 <table>
 <tr><td width="50%" valign="top"><a href="https://github.com/SckyzO/slurm_exporter"><b>slurm_exporter</b></a> · 🟩 Go<br>Slurm Exporter is a Prometheus exporter designed to scrape and expose a comprehensive range of performance and…<br><sub>⭐ 60 · 🍴 20</sub></td><td width="50%" valign="top"><a href="https://github.com/SckyzO/rackscope"><b>rackscope</b></a> · 🟦 TypeScript<br>Physical infrastructure visibility for data centers and HPC clusters<br><sub>⭐ 11</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/SckyzO/cosmos"><b>cosmos</b></a> · 🟦 TypeScript<br>React design system for admin panels, dashboards and monitoring tools: Tailwind 4 theme (4 themes, 12 accents), 182…<br><sub>⭐ 5 · 🍴 1</sub></td><td width="50%" valign="top"><a href="https://github.com/SckyzO/monitoring-hub"><b>monitoring-hub</b></a> · 🟨 Python<br>🏭 Automated Software Factory for Prometheus Exporters. Multi-arch RPM/DEB packages + OCI images. GPG-signed…<br><sub>⭐ 2</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/SckyzO/cosmos"><b>cosmos</b></a> · 🟦 TypeScript<br>React design system for admin panels, dashboards and monitoring tools: Tailwind 4 theme (4 themes, 12 accents), 186…<br><sub>⭐ 5 · 🍴 1</sub></td><td width="50%" valign="top"><a href="https://github.com/SckyzO/monitoring-hub"><b>monitoring-hub</b></a> · 🟨 Python<br>🏭 Automated Software Factory for Prometheus Exporters. Multi-arch RPM/DEB packages + OCI images. GPG-signed…<br><sub>⭐ 2</sub></td></tr>
 </table>
 <!-- cards:projects:end -->
 
@@ -86,7 +86,7 @@ Pull requests I opened on projects I don't own.
 | [Dtcreation/Firmware-Molise-Artillery](https://github.com/Dtcreation/Firmware-Molise-Artillery) | 7 | 67 |
 | [ClusterLabs/ha_cluster_exporter](https://github.com/ClusterLabs/ha_cluster_exporter) | 2 | 84 |
 | [treydock/eseries_exporter](https://github.com/treydock/eseries_exporter) | 2 | 7 |
-| [prometheus/docs](https://github.com/prometheus/docs) | 1 | 727 |
+| [prometheus/docs](https://github.com/prometheus/docs) | 1 | 728 |
 <!-- cards:contributions:end -->
 
 <div align="center">
