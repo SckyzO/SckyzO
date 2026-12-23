@@ -44,11 +44,11 @@
 
 <!-- cards:languages:start -->
 ```text
-TypeScript  🟦🟦🟦🟦🟦🟦🟦⬜⬜⬜  66 %
-HTML        ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜  14 %
-Go          🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜   9 %
-Python      🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜   8 %
-JavaScript  🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   3 %
+TypeScript  🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜  59 %
+HTML        ⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜  24 %
+Go          🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜   8 %
+Python      🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜   7 %
+JavaScript  🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   2 %
 ```
 <!-- cards:languages:end -->
 
@@ -67,7 +67,7 @@ JavaScript  🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   3 %
 
 <!-- cards:releases:start -->
 ```diff
-+ cosmos                      @sckyzo/cosmos-charts@0.17.0  2026-12-18
++ cosmos                      @sckyzo/cosmos-charts@0.18.1  2026-12-23
 + grafana-plugin-slurm-panel  v0.1.2                        2026-11-27
 + suivi-loyers                v1.3.1                        2026-10-30
 + slurm_exporter              v1.8.6                        2026-10-27
