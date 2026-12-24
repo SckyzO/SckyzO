@@ -24,7 +24,7 @@
 <!-- cards:stats:start -->
 <div align="center">
 
-| 📦 **62** | ⭐ **114** | 🔥 **10.5k** | 🗓️ **15** |
+| 📦 **63** | ⭐ **114** | 🔥 **10.6k** | 🗓️ **15** |
 |:-:|:-:|:-:|:-:|
 | Repositories | Stars | Contributions (last year) | Years on GitHub |
 
@@ -44,9 +44,9 @@
 
 <!-- cards:languages:start -->
 ```text
-TypeScript  🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜  59 %
-HTML        ⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜  24 %
-Go          🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜   8 %
+TypeScript  🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜  60 %
+HTML        ⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜  23 %
+Go          🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜   7 %
 Python      🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜   7 %
 JavaScript  🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   2 %
 ```
@@ -82,11 +82,11 @@ Pull requests I opened on projects I don't own.
 <!-- cards:contributions:start -->
 | Repository | Pull requests | ⭐ |
 |---|:-:|:-:|
-| [fairecasoimeme/Zlinky_TIC](https://github.com/fairecasoimeme/Zlinky_TIC) | 7 | 467 |
+| [fairecasoimeme/Zlinky_TIC](https://github.com/fairecasoimeme/Zlinky_TIC) | 7 | 468 |
 | [Dtcreation/Firmware-Molise-Artillery](https://github.com/Dtcreation/Firmware-Molise-Artillery) | 7 | 67 |
 | [ClusterLabs/ha_cluster_exporter](https://github.com/ClusterLabs/ha_cluster_exporter) | 2 | 84 |
 | [treydock/eseries_exporter](https://github.com/treydock/eseries_exporter) | 2 | 7 |
-| [prometheus/docs](https://github.com/prometheus/docs) | 1 | 728 |
+| [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs) | 1 | 11.5k |
 <!-- cards:contributions:end -->
 
 <div align="center">
