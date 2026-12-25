@@ -44,7 +44,7 @@
 
 <!-- cards:languages:start -->
 ```text
-TypeScript  🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜  60 %
+TypeScript  🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜  61 %
 HTML        ⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜  23 %
 Go          🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜   7 %
 Python      🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜   7 %
