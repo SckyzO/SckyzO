@@ -24,7 +24,7 @@
 <!-- cards:stats:start -->
 <div align="center">
 
-| 📦 **63** | ⭐ **114** | 🔥 **10.6k** | 🗓️ **15** |
+| 📦 **64** | ⭐ **114** | 🔥 **10.8k** | 🗓️ **15** |
 |:-:|:-:|:-:|:-:|
 | Repositories | Stars | Contributions (last year) | Years on GitHub |
 
@@ -44,8 +44,8 @@
 
 <!-- cards:languages:start -->
 ```text
-TypeScript  🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜  61 %
-HTML        ⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜  23 %
+TypeScript  🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜  62 %
+HTML        ⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜  22 %
 Go          🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜   7 %
 Python      🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜   7 %
 JavaScript  🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   2 %
@@ -67,7 +67,7 @@ JavaScript  🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   2 %
 
 <!-- cards:releases:start -->
 ```diff
-+ cosmos                      @sckyzo/cosmos-charts@0.18.1  2026-12-23
++ cosmos                      @sckyzo/cosmos-charts@0.21.0  2026-12-27
 + grafana-plugin-slurm-panel  v0.1.2                        2026-11-27
 + suivi-loyers                v1.3.1                        2026-10-30
 + slurm_exporter              v1.8.6                        2026-10-27
@@ -82,7 +82,7 @@ Pull requests I opened on projects I don't own.
 <!-- cards:contributions:start -->
 | Repository | Pull requests | ⭐ |
 |---|:-:|:-:|
-| [fairecasoimeme/Zlinky_TIC](https://github.com/fairecasoimeme/Zlinky_TIC) | 7 | 468 |
+| [fairecasoimeme/Zlinky_TIC](https://github.com/fairecasoimeme/Zlinky_TIC) | 7 | 470 |
 | [Dtcreation/Firmware-Molise-Artillery](https://github.com/Dtcreation/Firmware-Molise-Artillery) | 7 | 67 |
 | [ClusterLabs/ha_cluster_exporter](https://github.com/ClusterLabs/ha_cluster_exporter) | 2 | 84 |
 | [treydock/eseries_exporter](https://github.com/treydock/eseries_exporter) | 2 | 7 |
