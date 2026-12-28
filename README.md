@@ -24,7 +24,7 @@
 <!-- cards:stats:start -->
 <div align="center">
 
-| 📦 **64** | ⭐ **114** | 🔥 **10.8k** | 🗓️ **15** |
+| 📦 **64** | ⭐ **114** | 🔥 **10.9k** | 🗓️ **15** |
 |:-:|:-:|:-:|:-:|
 | Repositories | Stars | Contributions (last year) | Years on GitHub |
 
@@ -44,8 +44,8 @@
 
 <!-- cards:languages:start -->
 ```text
-TypeScript  🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜  62 %
-HTML        ⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜  22 %
+TypeScript  🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜  63 %
+HTML        ⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜  21 %
 Go          🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜   7 %
 Python      🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜   7 %
 JavaScript  🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   2 %
@@ -67,7 +67,7 @@ JavaScript  🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   2 %
 
 <!-- cards:releases:start -->
 ```diff
-+ cosmos                      @sckyzo/cosmos-charts@0.21.0  2026-12-27
++ cosmos                      @sckyzo/cosmos-charts@0.22.0  2026-12-28
 + grafana-plugin-slurm-panel  v0.1.2                        2026-11-27
 + suivi-loyers                v1.3.1                        2026-10-30
 + slurm_exporter              v1.8.6                        2026-10-27
@@ -86,7 +86,7 @@ Pull requests I opened on projects I don't own.
 | [Dtcreation/Firmware-Molise-Artillery](https://github.com/Dtcreation/Firmware-Molise-Artillery) | 7 | 67 |
 | [ClusterLabs/ha_cluster_exporter](https://github.com/ClusterLabs/ha_cluster_exporter) | 2 | 84 |
 | [treydock/eseries_exporter](https://github.com/treydock/eseries_exporter) | 2 | 7 |
-| [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs) | 1 | 11.5k |
+| [bluebanquise/user_interface](https://github.com/bluebanquise/user_interface) | 2 | 0 |
 <!-- cards:contributions:end -->
 
 <div align="center">
