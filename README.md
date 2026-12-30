@@ -24,7 +24,7 @@
 <!-- cards:stats:start -->
 <div align="center">
 
-| 📦 **64** | ⭐ **114** | 🔥 **11.1k** | 🗓️ **15** |
+| 📦 **65** | ⭐ **114** | 🔥 **11.3k** | 🗓️ **15** |
 |:-:|:-:|:-:|:-:|
 | Repositories | Stars | Contributions (last year) | Years on GitHub |
 
@@ -44,11 +44,11 @@
 
 <!-- cards:languages:start -->
 ```text
-TypeScript  🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜  64 %
-HTML        ⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜  21 %
+TypeScript  🟦🟦🟦🟦🟦🟦🟦⬜⬜⬜  74 %
+HTML        ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜  10 %
 Go          🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜   7 %
-Python      🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜   6 %
-JavaScript  🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   2 %
+Python      🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜   7 %
+Shell       ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜   2 %
 ```
 <!-- cards:languages:end -->
 
@@ -67,11 +67,11 @@ JavaScript  🟧⬜⬜⬜⬜⬜⬜⬜⬜⬜   2 %
 
 <!-- cards:releases:start -->
 ```diff
-+ bluebanquise-ui             v0.3.0                        2026-12-29
++ bluebanquise-ui             v0.3.1                        2026-12-30
++ aufait                      v0.1.0                        2026-12-30
 + cosmos                      @sckyzo/cosmos-charts@0.22.0  2026-12-28
 + grafana-plugin-slurm-panel  v0.1.2                        2026-11-27
 + suivi-loyers                v1.3.1                        2026-10-30
-+ slurm_exporter              v1.8.6                        2026-10-27
 ```
 <!-- cards:releases:end -->
 
