@@ -24,7 +24,7 @@
 <!-- cards:stats:start -->
 <div align="center">
 
-| 📦 **65** | ⭐ **114** | 🔥 **11.5k** | 🗓️ **15** |
+| 📦 **65** | ⭐ **114** | 🔥 **11.7k** | 🗓️ **15** |
 |:-:|:-:|:-:|:-:|
 | Repositories | Stars | Contributions (last year) | Years on GitHub |
 
@@ -44,9 +44,9 @@
 
 <!-- cards:languages:start -->
 ```text
-TypeScript  🟦🟦🟦🟦🟦🟦🟦🟦⬜⬜  75 %
-HTML        ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜  10 %
-Go          🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜   7 %
+TypeScript  🟦🟦🟦🟦🟦🟦🟦🟦⬜⬜  76 %
+HTML        ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜   9 %
+Go          🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜   6 %
 Python      🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜   6 %
 Shell       ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜   2 %
 ```
@@ -67,8 +67,8 @@ Shell       ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜   2 %
 
 <!-- cards:releases:start -->
 ```diff
++ aufait                      v0.3.0                        2027-01-01
 + cosmos                      @sckyzo/cosmos-charts@0.23.0  2026-12-31
-+ aufait                      v0.2.0                        2026-12-31
 + bluebanquise-ui             v0.3.1                        2026-12-30
 + grafana-plugin-slurm-panel  v0.1.2                        2026-11-27
 + suivi-loyers                v1.3.1                        2026-10-30
@@ -82,7 +82,7 @@ Pull requests I opened on projects I don't own.
 <!-- cards:contributions:start -->
 | Repository | Pull requests | ⭐ |
 |---|:-:|:-:|
-| [fairecasoimeme/Zlinky_TIC](https://github.com/fairecasoimeme/Zlinky_TIC) | 7 | 471 |
+| [fairecasoimeme/Zlinky_TIC](https://github.com/fairecasoimeme/Zlinky_TIC) | 7 | 472 |
 | [Dtcreation/Firmware-Molise-Artillery](https://github.com/Dtcreation/Firmware-Molise-Artillery) | 7 | 67 |
 | [ClusterLabs/ha_cluster_exporter](https://github.com/ClusterLabs/ha_cluster_exporter) | 2 | 84 |
 | [treydock/eseries_exporter](https://github.com/treydock/eseries_exporter) | 2 | 7 |
