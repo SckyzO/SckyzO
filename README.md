@@ -24,7 +24,7 @@
 <!-- cards:stats:start -->
 <div align="center">
 
-| 📦 **65** | ⭐ **114** | 🔥 **11.7k** | 🗓️ **15** |
+| 📦 **65** | ⭐ **118** | 🔥 **11.9k** | 🗓️ **15** |
 |:-:|:-:|:-:|:-:|
 | Repositories | Stars | Contributions (last year) | Years on GitHub |
 
@@ -58,8 +58,8 @@ Shell       ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜   2 %
 
 <!-- cards:projects:start -->
 <table>
-<tr><td width="50%" valign="top"><a href="https://github.com/SckyzO/slurm_exporter"><b>slurm_exporter</b></a> · 🟩 Go<br>Slurm Exporter is a Prometheus exporter designed to scrape and expose a comprehensive range of performance and…<br><sub>⭐ 60 · 🍴 19</sub></td><td width="50%" valign="top"><a href="https://github.com/SckyzO/rackscope"><b>rackscope</b></a> · 🟦 TypeScript<br>Physical infrastructure visibility for data centers and HPC clusters<br><sub>⭐ 11</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/SckyzO/cosmos"><b>cosmos</b></a> · 🟦 TypeScript<br>React design system for admin panels, dashboards and monitoring tools: Tailwind 4 theme (4 themes, 12 accents), 186…<br><sub>⭐ 5 · 🍴 1</sub></td><td width="50%" valign="top"><a href="https://github.com/SckyzO/monitoring-hub"><b>monitoring-hub</b></a> · 🟨 Python<br>🏭 Automated Software Factory for Prometheus Exporters. Multi-arch RPM/DEB packages + OCI images. GPG-signed…<br><sub>⭐ 2</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/SckyzO/slurm_exporter"><b>slurm_exporter</b></a> · 🟩 Go<br>Slurm Exporter is a Prometheus exporter designed to scrape and expose a comprehensive range of performance and…<br><sub>⭐ 60 · 🍴 19</sub></td><td width="50%" valign="top"><a href="https://github.com/SckyzO/rackscope"><b>rackscope</b></a> · 🟦 TypeScript<br>Physical infrastructure visibility for data centers and HPC clusters<br><sub>⭐ 15</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/SckyzO/cosmos"><b>cosmos</b></a> · 🟦 TypeScript<br>React design system for admin panels, dashboards and monitoring tools: Tailwind 4 theme (4 themes, 12 accents), 187…<br><sub>⭐ 5 · 🍴 1</sub></td><td width="50%" valign="top"><a href="https://github.com/SckyzO/monitoring-hub"><b>monitoring-hub</b></a> · 🟨 Python<br>🏭 Automated Software Factory for Prometheus Exporters. Multi-arch RPM/DEB packages + OCI images. GPG-signed…<br><sub>⭐ 2</sub></td></tr>
 </table>
 <!-- cards:projects:end -->
 
@@ -67,11 +67,11 @@ Shell       ⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜   2 %
 
 <!-- cards:releases:start -->
 ```diff
++ cosmos                      @sckyzo/cosmos-charts@0.26.0  2027-01-02
++ cosmos-docusaurus-theme     v2.2.8                        2027-01-02
++ bluebanquise-ui             v0.4.0                        2027-01-02
 + aufait                      v0.3.0                        2027-01-01
-+ cosmos                      @sckyzo/cosmos-charts@0.23.0  2026-12-31
-+ bluebanquise-ui             v0.3.1                        2026-12-30
 + grafana-plugin-slurm-panel  v0.1.2                        2026-11-27
-+ suivi-loyers                v1.3.1                        2026-10-30
 ```
 <!-- cards:releases:end -->
 
